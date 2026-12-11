@@ -1,0 +1,26 @@
+{
+  "coverage": {
+    "accounts_available": 787,
+    "bundles_selected": 113,
+    "bundles_with_app_files": 113,
+    "bundles_with_attempts": 108
+  },
+  "attempts": {
+    "route_observed": {
+      "attempts": 612,
+      "succeeded": null,
+      "failed": 112,
+      "failed_with_dns": 86,
+      "failed_with_timeout": 10,
+      "unclassified": null
+    },
+    "route_not_observed": {
+      "attempts": 2529,
+      "succeeded": 971,
+      "failed": 1442,
+      "failed_with_dns": 1307,
+      "failed_with_timeout": 101,
+      "unclassified": 116
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "2026-07": {
+    "early_free_to_purchase": {
+      "accounts": 368,
+      "median_days": 3.15,
+      "p75_days": 8.04
+    },
+    "registration": {
+      "accounts": 34578,
+      "free_connection_7d": 23225,
+      "trial_7d": 147,
+      "paid_7d": 982,
+      "paid_28d": 1126
+    },
+    "neither": {
+      "accounts": 10644,
+      "paid_days_7_to_28": 32
+    },
+    "free_proxy": {
+      "accounts": 22873,
+      "paid_days_7_to_28": 91
+    },
+    "first_checkout_14d": {
+      "accounts": 1598,
+      "same_order_activated_24h": 902,
+      "same_order_activated_7d": 902,
+      "any_paid_7d_after_order": 1054
+    },
+    "buyers_28d": {
+      "accounts": 1126,
+      "prior_trial": 126
+    },
+    "trial": {
+      "accounts": 79,
+      "paid_days_7_to_28": 21
+    },
+    "trials_7d": {
+      "accounts": 147,
+      "known_device": null,
+      "shared_device": 124,
+      "shared_small_device": 23,
+      "near_prior_trial_on_same_device": 12
+    },
+    "free_connection_days_7d": {
+      "account_days": 56959,
+      "same_calendar_day_with_ads": 13675,
+      "same_calendar_day_with_5plus_ads": 3537
+    }
+  },
+  "2026-08": {
+    "early_free_to_purchase": {
+      "accounts": 581,
+      "median_days": 3.86,
+      "p75_days": 9.52
+    },
+    "registration": {
+      "accounts": 54278,
+      "free_connection_7d": 39268,
+      "trial_7d": 199,
+      "paid_7d": 1302,
+      "paid_28d": 1548
+    },
+    "neither": {
+      "accounts": 14127,
+      "paid_days_7_to_28": 45
+    },
+    "free_proxy": {
+      "accounts": 38734,
+      "paid_days_7_to_28": 174
+    },
+    "buyers_28d": {
+      "accounts": 1548,
+      "prior_trial": 176
+    },
+    "first_checkout_14d": {
+      "accounts": 2146,
+      "same_order_activated_24h": 1188,
+      "same_order_activated_7d": 1188,
+      "any_paid_7d_after_order": 1406
+    },
+    "trial": {
+      "accounts": 115,
+      "paid_days_7_to_28": 27
+    },
+    "trials_7d": {
+      "accounts": 199,
+      "known_device": null,
+      "shared_device": 170,
+      "shared_small_device": 39,
+      "near_prior_trial_on_same_device": 17
+    },
+    "free_connection_days_7d": {
+      "account_days": 88018,
+      "same_calendar_day_with_ads": 16904,
+      "same_calendar_day_with_5plus_ads": 3668
+    }
+  }
+}
